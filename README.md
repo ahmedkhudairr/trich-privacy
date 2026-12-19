@@ -1,7 +1,7 @@
 # Trich privacy policy
 
-The public privacy policy for Trich, a macOS menu-bar app by Ahmed Khudair.
+The Trich privacy policy now lives on the Trich website:
 
-`index.html` is a static page served by GitHub Pages from the root of `main`:
+<https://www.trichapp.com/privacy>
 
-<https://ahmedkhudairr.github.io/trich-privacy/>
+`index.html` here is still served by GitHub Pages at <https://ahmedkhudairr.github.io/trich-privacy/>, because Trich builds up to 1.2 open that address. It carries the same text and points to the new page. Keep it up until no supported build uses it.
